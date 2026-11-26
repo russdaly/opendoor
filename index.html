@@ -226,6 +226,9 @@ details p { padding: 0 0 20px; color: var(--muted); }
 .final h2 { font-size: clamp(38px, 6vw, 68px); }
 .final .mk { height: 72px; aspect-ratio: 312 / 388; width: auto; color: var(--red); }
 footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+footer nav.legal { display: flex; gap: 6px 18px; flex-wrap: wrap; }
+footer nav.legal a { color: var(--muted); }
+footer .fine { display: block; margin-top: 14px; font-size: 12.5px; }
 footer .wrap { display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; align-items: center; }
 
 @media (max-width: 980px) {
@@ -566,7 +569,7 @@ footer .wrap { display: flex; gap: 16px; justify-content: space-between; flex-wr
 
   <section class="block tint">
     <div class="wrap">
-      <div class="head"><p class="kicker">Compare</p><h2>Agency results, without the agency.</h2></div>
+      <div class="head"><p class="kicker">Compare</p><h2>What an agency does, without the agency.</h2></div>
       <div class="tablewrap">
         <table>
           <thead><tr><th scope="col"></th><th scope="col">Ad agency</th><th scope="col">Church texting app</th><th scope="col" class="us">open door</th></tr></thead>
@@ -596,7 +599,7 @@ footer .wrap { display: flex; gap: 16px; justify-content: space-between; flex-wr
         <div><p class="kicker">Planting a church?</p><h3 style="font-size:26px">$49 a month until launch Sunday.</h3><p>Everything in open door for your pre-launch season: room for 500 people, 500 texts a month, 3 team members and 2 ads. Build your launch list, fill your interest meetings and invite your city to launch Sunday. On launch day you move to Small at $99 a month, the regular price for churches under 150.</p><p class="fine">Pre-launch only, for up to 12 months before your launch date. Ad budget is separate. Plants usually plan $30 to $50 a day for the 6 to 8 weeks before launch.</p></div>
         <a class="btn" href="https://open-door-production-0295.up.railway.app/#/signup">Start as a church plant</a>
       </div>
-      <div class="dwy"><div><p class="kicker">Want a person helping?</p><h3 style="font-size:24px">Done with you, $349 a month on top of any plan</h3><p>A monthly call, and we build and adjust your ads for you. Hello Church's done-for-you service is $599 a month before ads.</p></div><a class="btn ghost" href="https://open-door-production-0295.up.railway.app/#/signup">Start with a free trial</a></div>
+      <div class="dwy"><div><p class="kicker">Want a person helping?</p><h3 style="font-size:24px">Done with you, $349 a month on top of any plan</h3><p>A monthly call, and we build and adjust your ads for you.</p></div><a class="btn ghost" href="https://open-door-production-0295.up.railway.app/#/signup">Start with a free trial</a></div>
       <div class="founding"><b>Founding church offer</b><p>The first 20 churches get half off for their first year. In return, we'd love to share your results.</p><a class="btn" href="https://open-door-production-0295.up.railway.app/#/signup">Claim a founding spot</a></div>
       <div class="lifetime">
         <div><p class="kicker">Or pay once</p><h3 style="font-size:28px">Own open door for life.</h3><p>For the first 50 churches: buy the platform once and keep it, with every future feature. Texting is a separate $20 a month (750 texts), because every text costs us money too.</p></div>
@@ -661,8 +664,9 @@ footer .wrap { display: flex; gap: 16px; justify-content: space-between; flex-wr
   <div class="wrap">
     <a class="logo" href="#top" aria-label="open door home"><svg class="mk" aria-hidden="true" style="height:26px"><use href="#door" width="100%" height="100%"/></svg><svg class="wm" aria-hidden="true" style="height:18px"><use href="#wm" width="100%" height="100%"/></svg></a>
     <span>Guest follow-up for churches. Built alongside Golden City Church.</span>
-    <a href="https://open-door-production-0295.up.railway.app/#/login">Sign in</a>
+    <nav class="legal" aria-label="Legal"><a href="https://open-door-production-0295.up.railway.app/legal/terms">Terms</a><a href="https://open-door-production-0295.up.railway.app/legal/privacy">Privacy</a><a href="https://open-door-production-0295.up.railway.app/legal/refunds">Refunds</a><a href="https://open-door-production-0295.up.railway.app/legal/cookies">Cookies</a><a href="https://open-door-production-0295.up.railway.app/#/login">Sign in</a></nav>
   </div>
+  <p class="wrap fine">The church, people and messages shown on this page are examples. Prices are in US dollars. Ad results vary and are not guaranteed.</p>
 </footer>
 <script>
   // Light or dark: light by default, the visitor's choice remembered on this device.
